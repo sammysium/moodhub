@@ -1,0 +1,48 @@
+Scope:
+
+A clean, modern UI to log daily mood (e.g., emoji, scale, or custom input)
+A dashboard view showing mood trends over time
+Focus on usability, clarity, and visual hierarchy
+Bonus: thoughtful micro-interactions or subtle animations
+
+
+Aim:
+
+    capture the current mood of the user. Mood can be captured in terms of colors, like "i am feeling blue" which can be background or text. It can also be part of emoji or image; a quote.
+
+    show how they have been feeling over a given period like you been down 4 days of the week or your mondays are happier than your tuesdays.
+
+
+Guide:
+
+    app shouldn't interfer with my mood. like if i am mad and i open the app, the UI shouldn't make me madder. so
+        - light and not noisy design.
+        - i like to type but consider a person who dont like to type. do both.
+        - assume the app is my homie who i will be telling how i am feeling. can it appear to care and pay attention?
+        - based on my mood, it should recommend something. for e.g. i am angry, to calm me down visually; to recommend like take a walk?
+    
+
+    concerns
+        what if i am at work and wanna capture my mood right there? i dont want my mates to snoop on me. wait, even at home? 
+
+    personalizing
+        what if red is my peace color? what when am mad, i like to throw stuff? smash TV? what food calms me down? the app should try get close to what works for me so that if i click i tell it i am mad, a TV is smashed or it recommends me to take coffee or turns the screen into red?
+    
+
+    reasoning
+
+        i get sad when i get incomplete tasks from the proudct manager
+        i love when my partner sends me photo of a dog
+
+        bottom line...do we capture the reason why i am in a certain mood? a year from now , i can smile thinking i was sad but then happy cos i heard my dog is okay?
+    
+
+    user stories:
+        user opens the app. assume we are regsitered.
+        user sees the mood over the last 24 hours.
+        user have an easy way to add their mood and the dashboard auto updates to reflect the mood.
+    
+
+    final mission:
+
+        the UI should be light and not cluttered. I should know how i have been feeling easily, update my mood easily as well and keep track of my mood with optional of why. The app should sort of feel like a digital friend from the UI through colors and emojis. Curatech should track my mood but feel at the same time a friend + journal.
